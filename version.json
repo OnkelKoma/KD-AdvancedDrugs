@@ -1,18 +1,8 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "critical": false,
-  "released": "2026-12-10",
   "changelog": [
-    "Production skills: XP and levels per line with purity, speed and bonus product",
-    "Equipment wear and repair (lab_toolkit), up to 3 batches at once",
-    "Lab heat: smoke at the door and police calls for busy labs",
-    "Lab ownership for gangs: admin assign + buy/sell on the burner",
-    "Lab scenes: walk to the start pose, props pinned to the interior, setup re-applied on entry",
-    "Burner: fixed lost clicks, empty chats and double open; new context replies, typing, reminders",
-    "Meetings: correct spawn height, walk-in, greet, car window hand-over, flee from guns/police",
-    "Meeting points: closest-area fallback + /kdd meet tools (data/meetpoints.json)",
-    "Witness-based police chance (phone deals small, street deals higher)",
-    "Performance: adaptive ped scan, event-based goods check, faster phone query, new DB indexes"
+    "1.1.1: Opdateringstjekket er nu bygget ind i scriptet, Teleport til lab kan ikke længere hænge på en sort skærm"
   ],
   "download": "https://komadev.dk"
 }
